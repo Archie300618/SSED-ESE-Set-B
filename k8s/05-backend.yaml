@@ -33,6 +33,8 @@ spec:
             secretKeyRef:
               name: mysql-secret
               key: MYSQL_PASSWORD
+        - name: SPRING_APPLICATION_JSON
+          value: '{"management.metrics.distribution.percentiles-histogram.http.server.requests":true,"management.endpoint.health.show-details":"always"}'
         resources:
           requests:
             cpu: 250m
